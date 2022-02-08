@@ -1,3 +1,3 @@
-# **Python AI Detector**
+# **AI Detector**
 
-Algorithm made in Python, using OpenCV and HaarCascade which can identify anything, from Faces, to Cars, etc.
+Simple AI Algorithm Made In Python Able To Detect Things Using OpenCV Module and HaarCascade Method
